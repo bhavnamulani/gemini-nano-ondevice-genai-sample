@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+.idea/
+*.iml
+local.properties
+**/google-services.json
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+.DS_Store
+DerivedData/
+**/xcuserdata/
